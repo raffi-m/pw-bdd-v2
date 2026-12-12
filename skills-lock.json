@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "playwright-bdd": {
+      "commit": "3c9966b9225691d79439fa5d4ed147dfa39415dc",
+      "computedHash": "636b2090a316c57b3775d63a3a2f0749f43a548927d4d5334de89d87310a64d7",
+      "skillPath": "skills/playwright-bdd/SKILL.md",
+      "source": "vitalets/playwright-bdd",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
