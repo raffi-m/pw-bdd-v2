@@ -1,7 +1,27 @@
-# Playwright-BDD version
+# SauceDemo BDD Test Automation
 
-    npm install
-    npx playwright install chromium
-    npm test
-    npx playwright show-report
-    npx playwright test --headed   # after bddgen, or use HEADED=true npm test
+UI tests for [SauceDemo](https://www.saucedemo.com) using Playwright,
+TypeScript and playwright-bdd, with page objects and Gherkin scenarios.
+
+## Covered
+- Login: successful and rejected logins, logout
+- Cart: add a product
+
+## Setup
+```bash
+npm install
+npx playwright install chromium
+```
+
+## Run
+```bash
+npm test               # all tests
+npm run test:smoke     # smoke tests only
+npx playwright show-report
+```
+
+## Structure
+- `features/`: Gherkin scenarios
+- `src/steps/`: step definitions
+- `src/pages/`: page objects
+- `src/support/`: fixtures
