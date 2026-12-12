@@ -15,4 +15,9 @@ export class CartPage {
     await this.link.click();
     await this.page.waitForURL(/\/cart\.html$/);
   }
+
+  async remove(product: string) {
+    const testId = `remove-${product.toLowerCase().replace(/\s+/g, '-')}`;
+    await this.page.locator(`[data-test="${testId}"]`).click();
+  }
 }
