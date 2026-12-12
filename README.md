@@ -7,7 +7,8 @@ TypeScript and playwright-bdd, with page objects and Gherkin scenarios.
 
 ## Covered
 - Login: successful and rejected logins, logout
-- Cart: add a product
+- Cart: add and remove a product
+- Checkout: successful order and missing-information errors
 
 ## Setup
 ```bash
