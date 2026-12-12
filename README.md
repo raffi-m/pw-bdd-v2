@@ -1,5 +1,7 @@
 # SauceDemo BDD Test Automation
 
+![Tests](https://github.com/raffi-m/pw-bdd-v2/actions/workflows/playwright.yml/badge.svg)
+
 UI tests for [SauceDemo](https://www.saucedemo.com) using Playwright,
 TypeScript and playwright-bdd, with page objects and Gherkin scenarios.
 
