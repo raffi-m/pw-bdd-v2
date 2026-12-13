@@ -18,9 +18,9 @@ npx playwright install chromium
 
 ## Run
 ```bash
-npm test               # all tests
-npm run test:smoke     # smoke tests only
-npx playwright show-report
+npm test                        # all tests
+npm run test:smoke              # smoke tests only
+npx playwright show-report      # smoke tests only
 ```
 
 ## Structure
